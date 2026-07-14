@@ -1,6 +1,6 @@
 # Lingxing MCP
 
-> **作者**：Zach ｜ 公众号「Zach的进化笔记」
+> **作者**：[Zach](https://github.com/zach22-1999) ｜ 公众号「Zach的进化笔记」
 >
 > 把领星 ERP 的读取能力整理成可复用、可共享、可被 Claude Code / Codex / Cursor 直接调用的只读 MCP 基础设施，重点服务技术型卖家和 AI 协作用户。
 
