@@ -1,3 +1,5 @@
+
+
 # Lingxing MCP
 
 > **作者**：[Zach](https://github.com/zach22-1999) ｜ 公众号「Zach的进化笔记」
@@ -174,7 +176,7 @@
 你需要准备一台固定出口云服务器，然后：
 
 1. 配置 `LINGXING_APP_ID`
-2. 配置 `LINGXING_APP_SECRET`
+2. 配置 `LINGXING_APP_SECRET` 与 `LINGXING_MCP_TOKENS_FILE`
 3. 启动 `HTTP gateway`
 4. 做最小健康检查
 5. 把网关地址和成员令牌发给团队成员
