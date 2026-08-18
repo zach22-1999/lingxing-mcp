@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/zach22-1999-lingxing-mcp-badge.png)](https://mseep.ai/app/zach22-1999-lingxing-mcp)
+
 # Lingxing MCP
 
 > **作者**：[Zach](https://github.com/zach22-1999) ｜ 公众号「Zach的进化笔记」
